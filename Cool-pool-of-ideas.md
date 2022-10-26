@@ -27,4 +27,5 @@ Open an issue for each idea that needs further discussion (and add a link to it!
 
 - The address for the `/lfo/1` could actually be anything, so we could have named functions like `/fast`, `/slow` or whatever with a def:
 `/lfo/1 /line 0.2 1 0.5`
-  
+
+- [ ] *Tween/Interpolation functions for animations*: decide the frame rate with a *wave-shape*. This way the same frames can be used with different timings.
