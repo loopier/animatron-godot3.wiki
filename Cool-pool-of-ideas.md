@@ -29,3 +29,5 @@ Open an issue for each idea that needs further discussion (and add a link to it!
 `/lfo/1 /line 0.2 1 0.5`
 
 - [ ] **Tween/Interpolation functions for animations**: decide the frame rate with a *wave-shape*. This way the same frames can be used with different timings.
+
+- [ ] **Masks** : use actors as masks of other actors
