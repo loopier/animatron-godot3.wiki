@@ -28,6 +28,8 @@ Open an issue for each idea that needs further discussion (and add a link to it!
 - The address for the `/lfo/1` could actually be anything, so we could have named functions like `/fast`, `/slow` or whatever with a def:
 `/lfo/1 /line 0.2 1 0.5`
 
+- [ ] **OSC messages as arguments of other OSC messages** : Not sure about this, but is related to the `LFO` idea: being able to pass another OSC message as a parameter. Something like a callback? Maybe this could be used to create the sequences of animations (?). *Not at all sure it's worth the headache!*
+
 - [ ] **Tween/Interpolation functions for animations**: decide the frame rate with a *wave-shape*. This way the same frames can be used with different timings.
 
 - [ ] **Masks** : use actors as masks of other actors
